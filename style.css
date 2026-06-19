@@ -1,0 +1,42 @@
+html{
+	scroll-behavior: smooth;
+}
+.quiz_app{
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	margin: 0em;
+	background-color: lightsteelblue;
+	width: 100%;
+}
+.quiz_app_header{
+	display: flex;
+	justify-content: center;
+	height: 10vh;
+	background-color: lightseagreen;
+	width: 100%;
+	max-width: 25em;
+}
+.quiz_app_main{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 80vh;
+	width: 100%;
+	max-width: 16.7em;
+	background-color: steelblue;
+	font-size: 1.5em;
+}
+.quiz_app_footer{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 10vh;
+	background-color: lightseagreen;
+	width: 100%;
+	max-width: 16.7em;
+	font-size: 1.5em;
+}
+.quiz_container{
+
+}
